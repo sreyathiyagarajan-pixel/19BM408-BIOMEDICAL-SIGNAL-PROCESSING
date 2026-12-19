@@ -1,4 +1,4 @@
-# GENERATION OF STANDARD DISCRETE-TIME SIGNALS
+<img width="3072" height="4096" alt="image" src="https://github.com/user-attachments/assets/6e293156-6bd2-4455-9c7a-de69c2b9f66a" /># GENERATION OF STANDARD DISCRETE-TIME SIGNALS
 # AIM:
 To generate and plot standard discrete-time signals using MATLAB.
 # APPARATUS REQUIRED:
@@ -44,9 +44,14 @@ x(n)=a^n sin⁡(ωn)
 6.	Stop the program
 
 # MATLAB CODE:
+<img width="3072" height="4096" alt="image" src="https://github.com/user-attachments/assets/69fd81f1-d721-4789-9e57-5dcc466e8cca" />
+<img width="3072" height="4096" alt="image" src="https://github.com/user-attachments/assets/ea4331ee-ae96-4328-beba-f9db23520202" />
+
 
 
 # OUTPUT GRAPH:
+<img width="3072" height="4096" alt="image" src="https://github.com/user-attachments/assets/6e3b820b-4106-4eea-9c60-e45d870c765a" />
+
 
 # Result :
 Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
