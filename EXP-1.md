@@ -1,4 +1,4 @@
-<img width="3072" height="4096" alt="image" src="https://github.com/user-attachments/assets/6e293156-6bd2-4455-9c7a-de69c2b9f66a" /># GENERATION OF STANDARD DISCRETE-TIME SIGNALS
+ GENERATION OF STANDARD DISCRETE-TIME SIGNALS
 # AIM:
 To generate and plot standard discrete-time signals using MATLAB.
 # APPARATUS REQUIRED:
